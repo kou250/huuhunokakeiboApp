@@ -1,0 +1,45 @@
+name: huuhunokakeibo
+configFiles:
+  Debug: configs/Debug.xcconfig
+  Release: configs/Release.xcconfig
+targets:
+  Shino:
+    type: application
+    platform: iOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kt.huuhunokakeibo
+    sources:
+      - path: Shared
+      - path: SharedApp
+      - path: Shino
+  Ippan:
+    type: application
+    platform: iOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kt.huuhunokakeiboIppan
+    sources:
+      - path: Shared
+      - path: SharedApp
+      - path: Ippan
+  ShinoWithApi:
+    type: application
+    platform: iOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kt.huuhunokakeiboWithApi
+    sources:
+      - path: Shared
+      - path: SharedApi
+      - path: ShinoWithApi
+  IppanWithApi:
+    type: application
+    platform: iOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kt.huuhunokakeiboIppanWithApi
+    sources:
+      - path: Shared
+      - path: SharedApi
+      - path: IppanWithApi

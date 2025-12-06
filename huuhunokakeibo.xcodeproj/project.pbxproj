@@ -1,0 +1,1361 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		042384E23B82C2A6292264F5 /* OtherOperatorButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 651D5C793DA11C5C391B3AC9 /* OtherOperatorButtons.swift */; };
+		0901413B2D2A3461009E77F0 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0901413A2D2A3461009E77F0 /* LoginView.swift */; };
+		0901413C2D2A3461009E77F0 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0901413A2D2A3461009E77F0 /* LoginView.swift */; };
+		090510602E04DFCF005AB7DF /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09FC03782CDF7BD4001F71AA /* ViewModel.swift */; };
+		090C1DE12CE0B95500B2AF6D /* SampleIppan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 090C1DE02CE0B95500B2AF6D /* SampleIppan.swift */; };
+		09998FDF2CFB06A300201E0A /* ApiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09998FDE2CFB06A300201E0A /* ApiKyoutuu.swift */; };
+		09998FE02CFB06A300201E0A /* ApiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09998FDE2CFB06A300201E0A /* ApiKyoutuu.swift */; };
+		09F8B56A2D4F9018006D8E57 /* Kyouyuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F8B5692D4F9018006D8E57 /* Kyouyuu.swift */; };
+		09F8B56B2D4F9018006D8E57 /* Kyouyuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F8B5692D4F9018006D8E57 /* Kyouyuu.swift */; };
+		09F8B56F2D4F9112006D8E57 /* Kyouyuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F8B56C2D4F904C006D8E57 /* Kyouyuu.swift */; };
+		09F8B5702D4F9112006D8E57 /* Kyouyuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F8B56C2D4F904C006D8E57 /* Kyouyuu.swift */; };
+		09FC03702CDF7A8A001F71AA /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09FC036E2CDF7A8A001F71AA /* ViewModel.swift */; };
+		09FC03742CDF7A8A001F71AA /* PurchaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09FC036F2CDF7A8A001F71AA /* PurchaseService.swift */; };
+		09FC037A2CDF7BD4001F71AA /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09FC03782CDF7BD4001F71AA /* ViewModel.swift */; };
+		09FC037B2CDF7BD4001F71AA /* PurchaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09FC03792CDF7BD4001F71AA /* PurchaseService.swift */; };
+		09FC03822CDF7C08001F71AA /* PurchaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09FC03802CDF7C08001F71AA /* PurchaseService.swift */; };
+		09FC03832CDF7C08001F71AA /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09FC03812CDF7C08001F71AA /* ViewModel.swift */; };
+		09FC03862CDF7C36001F71AA /* PurchaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09FC03842CDF7C36001F71AA /* PurchaseService.swift */; };
+		09FC038D2CDF9F03001F71AA /* Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 312522A64F2F90D86764813C /* Extension.swift */; };
+		09FC038E2CDF9F04001F71AA /* Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 312522A64F2F90D86764813C /* Extension.swift */; };
+		09FC038F2CDF9F0A001F71AA /* OperatorButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4458C6B98FD2AC4E1DD6DC4 /* OperatorButtons.swift */; };
+		09FC03902CDF9F0A001F71AA /* OtherOperatorButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 651D5C793DA11C5C391B3AC9 /* OtherOperatorButtons.swift */; };
+		09FC03922CDF9F0A001F71AA /* KeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E69501776DAC959DE0F2893 /* KeyboardView.swift */; };
+		09FC03932CDF9F0A001F71AA /* KyoutuuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20DD63DC17FBACA43352F57B /* KyoutuuView.swift */; };
+		09FC03942CDF9F0A001F71AA /* NumberPlateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 778647059DA1804AE81A7637 /* NumberPlateView.swift */; };
+		09FC03952CDF9F0B001F71AA /* OperatorButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4458C6B98FD2AC4E1DD6DC4 /* OperatorButtons.swift */; };
+		09FC03962CDF9F0B001F71AA /* OtherOperatorButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 651D5C793DA11C5C391B3AC9 /* OtherOperatorButtons.swift */; };
+		09FC03982CDF9F0B001F71AA /* KeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E69501776DAC959DE0F2893 /* KeyboardView.swift */; };
+		09FC03992CDF9F0B001F71AA /* KyoutuuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20DD63DC17FBACA43352F57B /* KyoutuuView.swift */; };
+		09FC039A2CDF9F0B001F71AA /* NumberPlateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 778647059DA1804AE81A7637 /* NumberPlateView.swift */; };
+		09FC03D42CDF9F37001F71AA /* SettingsFixedCostEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7638FD729EDF75608811F88A /* SettingsFixedCostEditView.swift */; };
+		09FC03D52CDF9F37001F71AA /* huuhunokakeiboApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C72F21E9288F3DC9574EF2D /* huuhunokakeiboApp.swift */; };
+		09FC03D62CDF9F37001F71AA /* CategorySmallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6384B565E0E7623DE49DCD8E /* CategorySmallView.swift */; };
+		09FC03D82CDF9F37001F71AA /* KakeiboKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = F24F24AE148BE5D2FEF22FD8 /* KakeiboKyoutuu.swift */; };
+		09FC03D92CDF9F37001F71AA /* KakeiboSyuushiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46605CE3382D7F700B276FB2 /* KakeiboSyuushiKyoutuu.swift */; };
+		09FC03DA2CDF9F37001F71AA /* KakeiboTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2802756AA9E3905FEC6A1D3A /* KakeiboTabView.swift */; };
+		09FC03DB2CDF9F37001F71AA /* NyuusyutukinTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50BF8642C173BF17E25C1965 /* NyuusyutukinTabView.swift */; };
+		09FC03DC2CDF9F37001F71AA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4871272C45B72EBF0EA77ABC /* ContentView.swift */; };
+		09FC03DE2CDF9F37001F71AA /* CustomTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2447E22C46A1CEA10CF5DF73 /* CustomTabView.swift */; };
+		09FC03DF2CDF9F37001F71AA /* SettingsAggFixedCostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 496D90632560979A26D58453 /* SettingsAggFixedCostView.swift */; };
+		09FC03E02CDF9F37001F71AA /* Api.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC8C916678D49DF59B694AE7 /* Api.swift */; };
+		09FC03E12CDF9F37001F71AA /* SettingsKyuuryouView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD5C2B65585BD0616C153BBF /* SettingsKyuuryouView.swift */; };
+		09FC03E22CDF9F37001F71AA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C5D4BB223929EED3038786E /* SettingsView.swift */; };
+		09FC03E32CDF9F37001F71AA /* SyunyuuTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD549B895E95DD1E616CDF9 /* SyunyuuTabView.swift */; };
+		09FC03E42CDF9F37001F71AA /* SyuushiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79F79839EC1FC0336C0DB7BB /* SyuushiKyoutuu.swift */; };
+		09FC03E62CDF9F37001F71AA /* CustomKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2D4570234A8AAA82BD1F08C /* CustomKyoutuu.swift */; };
+		09FC03E82CDF9F37001F71AA /* FavoriteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD6486C3956394B48ADC5441 /* FavoriteView.swift */; };
+		09FC03E92CDF9F37001F71AA /* CategoryBetuListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74F7B457BEB2E85616D526C /* CategoryBetuListView.swift */; };
+		09FC03EA2CDF9F37001F71AA /* CustomSyuushiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B9256E7232A009039FE8964 /* CustomSyuushiKyoutuu.swift */; };
+		09FC03EB2CDF9F37001F71AA /* ShishituTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9835C79AD7C182E563B84DA /* ShishituTabView.swift */; };
+		09FC03EC2CDF9F37001F71AA /* HomeTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E25F0CDDDE1F52BED6C9C8FF /* HomeTabView.swift */; };
+		09FC03EE2CDF9F37001F71AA /* NyuuryokuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C79BEDFCFFAD5DACEF0D04B /* NyuuryokuView.swift */; };
+		09FC03F12CDF9F37001F71AA /* SettingsFixedCostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53F56AD085A3B5E5D6A9DD02 /* SettingsFixedCostView.swift */; };
+		09FC03F22CDF9F37001F71AA /* CategoryMiddleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B46849072BC0E629318C0D7 /* CategoryMiddleView.swift */; };
+		09FC03F42CDF9F37001F71AA /* SettingsAggRangeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE66BE1449BE8C3FA9CEBAC /* SettingsAggRangeView.swift */; };
+		09FC03F62CDF9F37001F71AA /* CategorySmallEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A283F78A40D172EF09377281 /* CategorySmallEditView.swift */; };
+		09FC03F72CDF9F37001F71AA /* CategoryLargeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDE5C165FBE81A4E1D9816B5 /* CategoryLargeView.swift */; };
+		09FC03F82CDF9F37001F71AA /* CustomCategoryBetuListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B05070B58F0712A4AB88196C /* CustomCategoryBetuListView.swift */; };
+		09FC03F92CDF9F38001F71AA /* SettingsFixedCostEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7638FD729EDF75608811F88A /* SettingsFixedCostEditView.swift */; };
+		09FC03FA2CDF9F38001F71AA /* huuhunokakeiboApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C72F21E9288F3DC9574EF2D /* huuhunokakeiboApp.swift */; };
+		09FC03FB2CDF9F38001F71AA /* CategorySmallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6384B565E0E7623DE49DCD8E /* CategorySmallView.swift */; };
+		09FC03FD2CDF9F38001F71AA /* KakeiboKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = F24F24AE148BE5D2FEF22FD8 /* KakeiboKyoutuu.swift */; };
+		09FC03FE2CDF9F38001F71AA /* KakeiboSyuushiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46605CE3382D7F700B276FB2 /* KakeiboSyuushiKyoutuu.swift */; };
+		09FC03FF2CDF9F38001F71AA /* KakeiboTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2802756AA9E3905FEC6A1D3A /* KakeiboTabView.swift */; };
+		09FC04002CDF9F38001F71AA /* NyuusyutukinTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50BF8642C173BF17E25C1965 /* NyuusyutukinTabView.swift */; };
+		09FC04012CDF9F38001F71AA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4871272C45B72EBF0EA77ABC /* ContentView.swift */; };
+		09FC04032CDF9F38001F71AA /* CustomTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2447E22C46A1CEA10CF5DF73 /* CustomTabView.swift */; };
+		09FC04042CDF9F38001F71AA /* SettingsAggFixedCostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 496D90632560979A26D58453 /* SettingsAggFixedCostView.swift */; };
+		09FC04052CDF9F38001F71AA /* Api.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC8C916678D49DF59B694AE7 /* Api.swift */; };
+		09FC04062CDF9F38001F71AA /* SettingsKyuuryouView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD5C2B65585BD0616C153BBF /* SettingsKyuuryouView.swift */; };
+		09FC04072CDF9F38001F71AA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C5D4BB223929EED3038786E /* SettingsView.swift */; };
+		09FC04082CDF9F38001F71AA /* SyunyuuTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BD549B895E95DD1E616CDF9 /* SyunyuuTabView.swift */; };
+		09FC04092CDF9F38001F71AA /* SyuushiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79F79839EC1FC0336C0DB7BB /* SyuushiKyoutuu.swift */; };
+		09FC040B2CDF9F38001F71AA /* CustomKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2D4570234A8AAA82BD1F08C /* CustomKyoutuu.swift */; };
+		09FC040D2CDF9F38001F71AA /* FavoriteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD6486C3956394B48ADC5441 /* FavoriteView.swift */; };
+		09FC040E2CDF9F38001F71AA /* CategoryBetuListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74F7B457BEB2E85616D526C /* CategoryBetuListView.swift */; };
+		09FC040F2CDF9F38001F71AA /* CustomSyuushiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B9256E7232A009039FE8964 /* CustomSyuushiKyoutuu.swift */; };
+		09FC04102CDF9F38001F71AA /* ShishituTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9835C79AD7C182E563B84DA /* ShishituTabView.swift */; };
+		09FC04112CDF9F38001F71AA /* HomeTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E25F0CDDDE1F52BED6C9C8FF /* HomeTabView.swift */; };
+		09FC04132CDF9F38001F71AA /* NyuuryokuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C79BEDFCFFAD5DACEF0D04B /* NyuuryokuView.swift */; };
+		09FC04162CDF9F38001F71AA /* SettingsFixedCostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53F56AD085A3B5E5D6A9DD02 /* SettingsFixedCostView.swift */; };
+		09FC04172CDF9F38001F71AA /* CategoryMiddleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B46849072BC0E629318C0D7 /* CategoryMiddleView.swift */; };
+		09FC04192CDF9F38001F71AA /* SettingsAggRangeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE66BE1449BE8C3FA9CEBAC /* SettingsAggRangeView.swift */; };
+		09FC041B2CDF9F38001F71AA /* CategorySmallEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A283F78A40D172EF09377281 /* CategorySmallEditView.swift */; };
+		09FC041C2CDF9F38001F71AA /* CategoryLargeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDE5C165FBE81A4E1D9816B5 /* CategoryLargeView.swift */; };
+		09FC041D2CDF9F38001F71AA /* CustomCategoryBetuListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B05070B58F0712A4AB88196C /* CustomCategoryBetuListView.swift */; };
+		0E51A53B1082B2D7C0C54E1A /* CategorySmallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC3EC091C541BBB2311D4060 /* CategorySmallView.swift */; };
+		0F3CC59EF000082A0A77A61F /* Pods_Ippan.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8557E46F0D43038FFF8D8DDA /* Pods_Ippan.framework */; };
+		120A99FE8D06BAFD8C6F6F4B /* HomeTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D70363E898DACB1DAC88AEAC /* HomeTabView.swift */; };
+		143F9C1806F14F29D697280E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 27AD0EDE05492A07394F77F2 /* Assets.xcassets */; };
+		152E31F19201BD3322F8181E /* NumberPlateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 778647059DA1804AE81A7637 /* NumberPlateView.swift */; };
+		17E7773B69DC2E84E3EB5879 /* SettingsAggRangeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BE59751C15D089DBA0E5405 /* SettingsAggRangeView.swift */; };
+		1C0A3EE5FA2C336EA680C450 /* CategoryBetuListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 065B0583EF5527EF2B5DA858 /* CategoryBetuListView.swift */; };
+		1D7F9353295C6F82785F4C54 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4155B246B3485F7C675651E2 /* ContentView.swift */; };
+		1EEF5ED7D13D5478B712F7BE /* CategoryMiddleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72456B8318706A379C8776DE /* CategoryMiddleView.swift */; };
+		24FB76D264DBB27C76DA2A67 /* CustomSyuushiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4916FBA72BDCFCCD0A088383 /* CustomSyuushiKyoutuu.swift */; };
+		28621849AD647F01F34A6F27 /* CategoryLargeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECA2190FC74C44C68C04F402 /* CategoryLargeView.swift */; };
+		2B20BA0014AD8B96BE8CADF1 /* KeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E69501776DAC959DE0F2893 /* KeyboardView.swift */; };
+		2B2274646767830039A48998 /* CategorySmallEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3E6CFFD8D47CDC78EF0636A /* CategorySmallEditView.swift */; };
+		324C22A67F95F6B9C7F63C97 /* CategoryMiddleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72456B8318706A379C8776DE /* CategoryMiddleView.swift */; };
+		3F6B1ABB0E71A8D9EBFF99D2 /* Sample_Shino.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2A480E88A3DD7F0AC9A0104 /* Sample_Shino.swift */; };
+		42659E0CA38C004C5D380532 /* CustomTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 485DAB1D0B361D2548BEBDBC /* CustomTabView.swift */; };
+		460704C220946F771EA81D34 /* KakeiboTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EA5A93DAC07D9A02950AFE8 /* KakeiboTabView.swift */; };
+		48BA87840ACE828F12196480 /* Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 312522A64F2F90D86764813C /* Extension.swift */; };
+		4AA5CC0629781C94C1AB03F1 /* Pods_Shino.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 46876AEC393F45DBDDF0AD26 /* Pods_Shino.framework */; };
+		4DD8CC1C20758C2EBD369981 /* OperatorButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4458C6B98FD2AC4E1DD6DC4 /* OperatorButtons.swift */; };
+		51BFFE194271F7E523A5D2D2 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29868901F6AA144F4AB4F55B /* SettingsView.swift */; };
+		5B6EA8CFC99C67D1781D0B3E /* KeyboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E69501776DAC959DE0F2893 /* KeyboardView.swift */; };
+		5BC6A959F91FA83B2BBF1FEC /* Sample_Ippan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E576B30B3EBD07E93085AF /* Sample_Ippan.swift */; };
+		5C9B02BD53E376805510C0E3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 12605870FF9D1469544910A1 /* Assets.xcassets */; };
+		6017E534B476EAA6325D2F28 /* SettingsAggFixedCostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7EDE493E016468DF8A8A32F /* SettingsAggFixedCostView.swift */; };
+		6103C73FBC8F5747B200DDD1 /* CategoryBetuListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 065B0583EF5527EF2B5DA858 /* CategoryBetuListView.swift */; };
+		6287CCB907924D836348CF35 /* KakeiboKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4899E9EFD55042CA61AC3E91 /* KakeiboKyoutuu.swift */; };
+		6855A3A10412BDC7E8BB4AA4 /* NyuuryokuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7F2D05CCB72B8D6F2417AB /* NyuuryokuView.swift */; };
+		69A845C122EB4DE5B664B58B /* SettingsFixedCostEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3C7F0B999C0861E7EE2759F /* SettingsFixedCostEditView.swift */; };
+		6AA21A05579AC705247C1E61 /* huuhunokakeiboApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D22A3B914948C52AC11712 /* huuhunokakeiboApp.swift */; };
+		6BB90C8AB2264DB676C20E05 /* SettingsAggRangeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BE59751C15D089DBA0E5405 /* SettingsAggRangeView.swift */; };
+		6E40C4AD88C8246047B76233 /* CategorySmallEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3E6CFFD8D47CDC78EF0636A /* CategorySmallEditView.swift */; };
+		6FD1EE1678E31639E20A1E92 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29868901F6AA144F4AB4F55B /* SettingsView.swift */; };
+		773516CEFD92EAF5B10A94D6 /* KakeiboSyuushiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D7FF29CDA423D7D02760670 /* KakeiboSyuushiKyoutuu.swift */; };
+		78455DBB088BC7257955CE2F /* SettingsFixedCostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3717CFC91F9C19BF65C3B6A /* SettingsFixedCostView.swift */; };
+		7E88351DB1B50C4DAEE65912 /* CustomCategoryBetuListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B784852BEAE7A8B9738B14B0 /* CustomCategoryBetuListView.swift */; };
+		7E883B042A490B3565F6C911 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BCC031B12926E04B9B61A395 /* Assets.xcassets */; };
+		8371179E2C132ADA746226EE /* SyuushiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8059BA22F6CF0F817B0FC9C7 /* SyuushiKyoutuu.swift */; };
+		8C4220AC0DCC7EFFE5EA0918 /* FavoriteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E612031B6157C07D31C24F /* FavoriteView.swift */; };
+		9044F0B331A7DB239A460151 /* CustomCategoryBetuListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B784852BEAE7A8B9738B14B0 /* CustomCategoryBetuListView.swift */; };
+		9174AC1A1CC6058F667BE9EA /* NyuuryokuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7F2D05CCB72B8D6F2417AB /* NyuuryokuView.swift */; };
+		9702AA7503AB1E6B7B8C814B /* CustomKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 371FDA533295B3E53CC5BFAF /* CustomKyoutuu.swift */; };
+		975768D3C2C3D326BE636513 /* SettingsFixedCostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3717CFC91F9C19BF65C3B6A /* SettingsFixedCostView.swift */; };
+		9994B952E1720D93096A160E /* Pods_IppanWithApi.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 774B02A2EF9105246507CC66 /* Pods_IppanWithApi.framework */; };
+		9A5215FDF9F5FDEEC2446562 /* SyunyuuTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37CCC07AD975153CC3A28680 /* SyunyuuTabView.swift */; };
+		9E1444D16F25000F66FEDC82 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 12605870FF9D1469544910A1 /* Assets.xcassets */; };
+		9F2CB5B40EA0635113BEDA59 /* Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 312522A64F2F90D86764813C /* Extension.swift */; };
+		A3687A25502C1D5724E9F94C /* SettingsAggFixedCostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7EDE493E016468DF8A8A32F /* SettingsAggFixedCostView.swift */; };
+		A9A40256C198F6D121A5009F /* NumberPlateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 778647059DA1804AE81A7637 /* NumberPlateView.swift */; };
+		AD78FB3893A61BF5F28CEFF2 /* SettingsKyuuryouView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C5CFDC7C8ABB1A39506F7BB /* SettingsKyuuryouView.swift */; };
+		B22BEDF9D08C039F6E7DEDED /* FavoriteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E612031B6157C07D31C24F /* FavoriteView.swift */; };
+		B28B95822B4BB7A99C0A81C3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BCC031B12926E04B9B61A395 /* Assets.xcassets */; };
+		B6C199CAB7FED12B240DF502 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 27AD0EDE05492A07394F77F2 /* Assets.xcassets */; };
+		B6F0F9607D2951A342452B3F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4155B246B3485F7C675651E2 /* ContentView.swift */; };
+		B971EB8B51762FA6F798EC30 /* CustomTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 485DAB1D0B361D2548BEBDBC /* CustomTabView.swift */; };
+		BB438206F7208FDDE0AF659F /* CategorySmallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC3EC091C541BBB2311D4060 /* CategorySmallView.swift */; };
+		BDB1B80C7184249EBD847ECA /* NyuusyutukinTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7799D12B52C7405BCD98607 /* NyuusyutukinTabView.swift */; };
+		C5AAF47261802D72628B61E9 /* KyoutuuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20DD63DC17FBACA43352F57B /* KyoutuuView.swift */; };
+		C7122A598793069B0FB724CB /* HomeTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D70363E898DACB1DAC88AEAC /* HomeTabView.swift */; };
+		CF8F08D31D772A308C8C3AFC /* Sample_Shino.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EEC35BD29914E480BE8FC81 /* Sample_Shino.swift */; };
+		D1BADD45C306EA08DACCF2F1 /* Pods_ShinoWithApi.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0FAF68D2AAF0671EC080509E /* Pods_ShinoWithApi.framework */; };
+		D1D92847B0B239D89CA2E779 /* KakeiboTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EA5A93DAC07D9A02950AFE8 /* KakeiboTabView.swift */; };
+		D4CEBE11B124C83E42BB91D3 /* SettingsKyuuryouView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C5CFDC7C8ABB1A39506F7BB /* SettingsKyuuryouView.swift */; };
+		D9DADC456BEB20CB8385272A /* ShishituTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CBFC991DF9A6705AD83AF2A /* ShishituTabView.swift */; };
+		DB474F172B7F05178DBECEA3 /* huuhunokakeiboApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41D22A3B914948C52AC11712 /* huuhunokakeiboApp.swift */; };
+		DB9A4019E6CC60C9DFF7E704 /* ShishituTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CBFC991DF9A6705AD83AF2A /* ShishituTabView.swift */; };
+		E067B812621E68653F5F55B2 /* KakeiboKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4899E9EFD55042CA61AC3E91 /* KakeiboKyoutuu.swift */; };
+		E3E2CA740F8D110E0B1386F8 /* KakeiboSyuushiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D7FF29CDA423D7D02760670 /* KakeiboSyuushiKyoutuu.swift */; };
+		E4058E3B4807499DF05491CE /* Db.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E4DFD9CD0A6CAD19C032BCA /* Db.swift */; };
+		E718E688AA87EC88142720A4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 27AD0EDE05492A07394F77F2 /* Assets.xcassets */; };
+		EE437408EA5FBE29DB6C046B /* SyuushiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8059BA22F6CF0F817B0FC9C7 /* SyuushiKyoutuu.swift */; };
+		EFD375C3869345DE22A2EF36 /* OperatorButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4458C6B98FD2AC4E1DD6DC4 /* OperatorButtons.swift */; };
+		F13C0261EDEB1A7F63CD9DC2 /* Db.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E4DFD9CD0A6CAD19C032BCA /* Db.swift */; };
+		F1674698E2ECF7C13F81BD96 /* CategoryLargeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECA2190FC74C44C68C04F402 /* CategoryLargeView.swift */; };
+		F2003AE7944F11227AEC948A /* SyunyuuTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37CCC07AD975153CC3A28680 /* SyunyuuTabView.swift */; };
+		F254E95B72B6DEBEF3EBC35C /* CustomSyuushiKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4916FBA72BDCFCCD0A088383 /* CustomSyuushiKyoutuu.swift */; };
+		F2A65839C1675711771555BC /* OtherOperatorButtons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 651D5C793DA11C5C391B3AC9 /* OtherOperatorButtons.swift */; };
+		F582AFA74FCAFFF8D8C0C28A /* CustomKyoutuu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 371FDA533295B3E53CC5BFAF /* CustomKyoutuu.swift */; };
+		F7DC98F1EBA0C1A3FFFA0062 /* KyoutuuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20DD63DC17FBACA43352F57B /* KyoutuuView.swift */; };
+		F8E7F2B9ACDA16068FF41521 /* NyuusyutukinTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7799D12B52C7405BCD98607 /* NyuusyutukinTabView.swift */; };
+		F93179823182ACEC16A61B35 /* SettingsFixedCostEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3C7F0B999C0861E7EE2759F /* SettingsFixedCostEditView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		040525C44073AB06E059EB11 /* Pods-Shino.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Shino.debug.xcconfig"; path = "Target Support Files/Pods-Shino/Pods-Shino.debug.xcconfig"; sourceTree = "<group>"; };
+		065B0583EF5527EF2B5DA858 /* CategoryBetuListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryBetuListView.swift; sourceTree = "<group>"; };
+		06FC1CF95BA55997CEB0B349 /* Ippan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ippan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0901413A2D2A3461009E77F0 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		090C1DE02CE0B95500B2AF6D /* SampleIppan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleIppan.swift; sourceTree = "<group>"; };
+		09998FDE2CFB06A300201E0A /* ApiKyoutuu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiKyoutuu.swift; sourceTree = "<group>"; };
+		09F8B5692D4F9018006D8E57 /* Kyouyuu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Kyouyuu.swift; sourceTree = "<group>"; };
+		09F8B56C2D4F904C006D8E57 /* Kyouyuu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Kyouyuu.swift; sourceTree = "<group>"; };
+		09FC036E2CDF7A8A001F71AA /* ViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ViewModel.swift; sourceTree = "<group>"; };
+		09FC036F2CDF7A8A001F71AA /* PurchaseService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PurchaseService.swift; sourceTree = "<group>"; };
+		09FC03782CDF7BD4001F71AA /* ViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ViewModel.swift; sourceTree = "<group>"; };
+		09FC03792CDF7BD4001F71AA /* PurchaseService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PurchaseService.swift; sourceTree = "<group>"; };
+		09FC03802CDF7C08001F71AA /* PurchaseService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PurchaseService.swift; sourceTree = "<group>"; };
+		09FC03812CDF7C08001F71AA /* ViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ViewModel.swift; sourceTree = "<group>"; };
+		09FC03842CDF7C36001F71AA /* PurchaseService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PurchaseService.swift; sourceTree = "<group>"; };
+		09FC041E2CDFA031001F71AA /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0BD549B895E95DD1E616CDF9 /* SyunyuuTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyunyuuTabView.swift; sourceTree = "<group>"; };
+		0FAF68D2AAF0671EC080509E /* Pods_ShinoWithApi.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ShinoWithApi.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		11EF94BBD17B842B166207D4 /* IppanWithApi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IppanWithApi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		12605870FF9D1469544910A1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		12DFF712D62975FE5658DEED /* Pods-ShinoWithApi.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ShinoWithApi.release.xcconfig"; path = "Target Support Files/Pods-ShinoWithApi/Pods-ShinoWithApi.release.xcconfig"; sourceTree = "<group>"; };
+		1B9256E7232A009039FE8964 /* CustomSyuushiKyoutuu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomSyuushiKyoutuu.swift; sourceTree = "<group>"; };
+		1BE59751C15D089DBA0E5405 /* SettingsAggRangeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsAggRangeView.swift; sourceTree = "<group>"; };
+		1C5D4BB223929EED3038786E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1EEC35BD29914E480BE8FC81 /* Sample_Shino.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sample_Shino.swift; sourceTree = "<group>"; };
+		20DD63DC17FBACA43352F57B /* KyoutuuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KyoutuuView.swift; sourceTree = "<group>"; };
+		2447E22C46A1CEA10CF5DF73 /* CustomTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTabView.swift; sourceTree = "<group>"; };
+		27AD0EDE05492A07394F77F2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2802756AA9E3905FEC6A1D3A /* KakeiboTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakeiboTabView.swift; sourceTree = "<group>"; };
+		29868901F6AA144F4AB4F55B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2C79BEDFCFFAD5DACEF0D04B /* NyuuryokuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NyuuryokuView.swift; sourceTree = "<group>"; };
+		2D7FF29CDA423D7D02760670 /* KakeiboSyuushiKyoutuu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakeiboSyuushiKyoutuu.swift; sourceTree = "<group>"; };
+		312522A64F2F90D86764813C /* Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extension.swift; sourceTree = "<group>"; };
+		357E365AB87AB5393ABC0C36 /* Pods-IppanWithApi.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IppanWithApi.release.xcconfig"; path = "Target Support Files/Pods-IppanWithApi/Pods-IppanWithApi.release.xcconfig"; sourceTree = "<group>"; };
+		371FDA533295B3E53CC5BFAF /* CustomKyoutuu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomKyoutuu.swift; sourceTree = "<group>"; };
+		37CCC07AD975153CC3A28680 /* SyunyuuTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyunyuuTabView.swift; sourceTree = "<group>"; };
+		37E576B30B3EBD07E93085AF /* Sample_Ippan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sample_Ippan.swift; sourceTree = "<group>"; };
+		3DCC930C5BAC30034069E368 /* Shino.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Shino.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3E69501776DAC959DE0F2893 /* KeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardView.swift; sourceTree = "<group>"; };
+		4155B246B3485F7C675651E2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		41D22A3B914948C52AC11712 /* huuhunokakeiboApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = huuhunokakeiboApp.swift; sourceTree = "<group>"; };
+		46605CE3382D7F700B276FB2 /* KakeiboSyuushiKyoutuu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakeiboSyuushiKyoutuu.swift; sourceTree = "<group>"; };
+		46876AEC393F45DBDDF0AD26 /* Pods_Shino.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Shino.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		485DAB1D0B361D2548BEBDBC /* CustomTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTabView.swift; sourceTree = "<group>"; };
+		4871272C45B72EBF0EA77ABC /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		4899E9EFD55042CA61AC3E91 /* KakeiboKyoutuu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakeiboKyoutuu.swift; sourceTree = "<group>"; };
+		4916FBA72BDCFCCD0A088383 /* CustomSyuushiKyoutuu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomSyuushiKyoutuu.swift; sourceTree = "<group>"; };
+		496D90632560979A26D58453 /* SettingsAggFixedCostView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsAggFixedCostView.swift; sourceTree = "<group>"; };
+		4B46849072BC0E629318C0D7 /* CategoryMiddleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryMiddleView.swift; sourceTree = "<group>"; };
+		4CBFC991DF9A6705AD83AF2A /* ShishituTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShishituTabView.swift; sourceTree = "<group>"; };
+		4E4DFD9CD0A6CAD19C032BCA /* Db.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Db.swift; sourceTree = "<group>"; };
+		50BF8642C173BF17E25C1965 /* NyuusyutukinTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NyuusyutukinTabView.swift; sourceTree = "<group>"; };
+		53F56AD085A3B5E5D6A9DD02 /* SettingsFixedCostView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsFixedCostView.swift; sourceTree = "<group>"; };
+		5FE66BE1449BE8C3FA9CEBAC /* SettingsAggRangeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsAggRangeView.swift; sourceTree = "<group>"; };
+		6384B565E0E7623DE49DCD8E /* CategorySmallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategorySmallView.swift; sourceTree = "<group>"; };
+		651D5C793DA11C5C391B3AC9 /* OtherOperatorButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OtherOperatorButtons.swift; sourceTree = "<group>"; };
+		72456B8318706A379C8776DE /* CategoryMiddleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryMiddleView.swift; sourceTree = "<group>"; };
+		7638FD729EDF75608811F88A /* SettingsFixedCostEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsFixedCostEditView.swift; sourceTree = "<group>"; };
+		774B02A2EF9105246507CC66 /* Pods_IppanWithApi.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_IppanWithApi.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		778647059DA1804AE81A7637 /* NumberPlateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NumberPlateView.swift; sourceTree = "<group>"; };
+		79F79839EC1FC0336C0DB7BB /* SyuushiKyoutuu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyuushiKyoutuu.swift; sourceTree = "<group>"; };
+		7C5CFDC7C8ABB1A39506F7BB /* SettingsKyuuryouView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsKyuuryouView.swift; sourceTree = "<group>"; };
+		7D07EC1DE82001F3D26C1FD1 /* Pods-Shino.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Shino.release.xcconfig"; path = "Target Support Files/Pods-Shino/Pods-Shino.release.xcconfig"; sourceTree = "<group>"; };
+		8059BA22F6CF0F817B0FC9C7 /* SyuushiKyoutuu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyuushiKyoutuu.swift; sourceTree = "<group>"; };
+		8557E46F0D43038FFF8D8DDA /* Pods_Ippan.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Ippan.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		871D08FE5500F6D7656BFD5A /* Pods-Ippan.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ippan.release.xcconfig"; path = "Target Support Files/Pods-Ippan/Pods-Ippan.release.xcconfig"; sourceTree = "<group>"; };
+		892035E2C602D100FAD7B2CE /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		8C72F21E9288F3DC9574EF2D /* huuhunokakeiboApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = huuhunokakeiboApp.swift; sourceTree = "<group>"; };
+		8F7F2D05CCB72B8D6F2417AB /* NyuuryokuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NyuuryokuView.swift; sourceTree = "<group>"; };
+		9EA5A93DAC07D9A02950AFE8 /* KakeiboTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakeiboTabView.swift; sourceTree = "<group>"; };
+		A283F78A40D172EF09377281 /* CategorySmallEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategorySmallEditView.swift; sourceTree = "<group>"; };
+		A3C7F0B999C0861E7EE2759F /* SettingsFixedCostEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsFixedCostEditView.swift; sourceTree = "<group>"; };
+		A9A3D4885ECD24D934E716F1 /* ShinoWithApi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShinoWithApi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ABAD0D5C6E11E3D62B6C5F31 /* Pods-Ippan.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ippan.debug.xcconfig"; path = "Target Support Files/Pods-Ippan/Pods-Ippan.debug.xcconfig"; sourceTree = "<group>"; };
+		AD5C2B65585BD0616C153BBF /* SettingsKyuuryouView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsKyuuryouView.swift; sourceTree = "<group>"; };
+		B05070B58F0712A4AB88196C /* CustomCategoryBetuListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomCategoryBetuListView.swift; sourceTree = "<group>"; };
+		B197C9FAC804EF6A591AF38D /* Pods-ShinoWithApi.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ShinoWithApi.debug.xcconfig"; path = "Target Support Files/Pods-ShinoWithApi/Pods-ShinoWithApi.debug.xcconfig"; sourceTree = "<group>"; };
+		B28D341DE7A00E1AE54FBAAE /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		B2D4570234A8AAA82BD1F08C /* CustomKyoutuu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomKyoutuu.swift; sourceTree = "<group>"; };
+		B3717CFC91F9C19BF65C3B6A /* SettingsFixedCostView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsFixedCostView.swift; sourceTree = "<group>"; };
+		B3E6CFFD8D47CDC78EF0636A /* CategorySmallEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategorySmallEditView.swift; sourceTree = "<group>"; };
+		B784852BEAE7A8B9738B14B0 /* CustomCategoryBetuListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomCategoryBetuListView.swift; sourceTree = "<group>"; };
+		BC3EC091C541BBB2311D4060 /* CategorySmallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategorySmallView.swift; sourceTree = "<group>"; };
+		BCC031B12926E04B9B61A395 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C4458C6B98FD2AC4E1DD6DC4 /* OperatorButtons.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OperatorButtons.swift; sourceTree = "<group>"; };
+		C7EDE493E016468DF8A8A32F /* SettingsAggFixedCostView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsAggFixedCostView.swift; sourceTree = "<group>"; };
+		D2A480E88A3DD7F0AC9A0104 /* Sample_Shino.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sample_Shino.swift; sourceTree = "<group>"; };
+		D70363E898DACB1DAC88AEAC /* HomeTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeTabView.swift; sourceTree = "<group>"; };
+		DD6486C3956394B48ADC5441 /* FavoriteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteView.swift; sourceTree = "<group>"; };
+		E25F0CDDDE1F52BED6C9C8FF /* HomeTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeTabView.swift; sourceTree = "<group>"; };
+		E7799D12B52C7405BCD98607 /* NyuusyutukinTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NyuusyutukinTabView.swift; sourceTree = "<group>"; };
+		E84530C0EBE5FAB114E0EEEC /* Pods-IppanWithApi.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-IppanWithApi.debug.xcconfig"; path = "Target Support Files/Pods-IppanWithApi/Pods-IppanWithApi.debug.xcconfig"; sourceTree = "<group>"; };
+		EC8C916678D49DF59B694AE7 /* Api.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Api.swift; sourceTree = "<group>"; };
+		ECA2190FC74C44C68C04F402 /* CategoryLargeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryLargeView.swift; sourceTree = "<group>"; };
+		EDE5C165FBE81A4E1D9816B5 /* CategoryLargeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryLargeView.swift; sourceTree = "<group>"; };
+		F24F24AE148BE5D2FEF22FD8 /* KakeiboKyoutuu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakeiboKyoutuu.swift; sourceTree = "<group>"; };
+		F6E612031B6157C07D31C24F /* FavoriteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteView.swift; sourceTree = "<group>"; };
+		F74F7B457BEB2E85616D526C /* CategoryBetuListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryBetuListView.swift; sourceTree = "<group>"; };
+		F9835C79AD7C182E563B84DA /* ShishituTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShishituTabView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0F01A519789D3569CA6A9815 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F3CC59EF000082A0A77A61F /* Pods_Ippan.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		455976AEC60EADF1B78B6869 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9994B952E1720D93096A160E /* Pods_IppanWithApi.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		64469103A0044B07B396C156 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1BADD45C306EA08DACCF2F1 /* Pods_ShinoWithApi.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E7F3174B51A4CA663743FCA9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4AA5CC0629781C94C1AB03F1 /* Pods_Shino.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3CC18B066B322940753A71BA = {
+			isa = PBXGroup;
+			children = (
+				ABD2BF2D0AE98820CB0ED3AB /* configs */,
+				EFA1CA81BB26A947895F911E /* Shared */,
+				9A42274909CAAD1BE26BCE22 /* SharedApp */,
+				9C7AD1CC59EE29EE460ACC95 /* Shino */,
+				539B06C651673099A13D5989 /* Ippan */,
+				DC56A709B3F67A1C9DF37C47 /* SharedApi */,
+				E239D9C6C7EA24DD7FB4C39C /* ShinoWithApi */,
+				E4257AAEB95B1E1F3C32051A /* IppanWithApi */,
+				BBBC5DE7D1D4AE871175F795 /* Products */,
+				5F774ADB24A489A91083F4F0 /* Pods */,
+				4D10D38A12DCA3F2C255EC68 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		4D10D38A12DCA3F2C255EC68 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8557E46F0D43038FFF8D8DDA /* Pods_Ippan.framework */,
+				774B02A2EF9105246507CC66 /* Pods_IppanWithApi.framework */,
+				46876AEC393F45DBDDF0AD26 /* Pods_Shino.framework */,
+				0FAF68D2AAF0671EC080509E /* Pods_ShinoWithApi.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		539B06C651673099A13D5989 /* Ippan */ = {
+			isa = PBXGroup;
+			children = (
+				09FC03802CDF7C08001F71AA /* PurchaseService.swift */,
+				090C1DE02CE0B95500B2AF6D /* SampleIppan.swift */,
+				09FC03812CDF7C08001F71AA /* ViewModel.swift */,
+			);
+			path = Ippan;
+			sourceTree = "<group>";
+		};
+		5F774ADB24A489A91083F4F0 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				ABAD0D5C6E11E3D62B6C5F31 /* Pods-Ippan.debug.xcconfig */,
+				871D08FE5500F6D7656BFD5A /* Pods-Ippan.release.xcconfig */,
+				E84530C0EBE5FAB114E0EEEC /* Pods-IppanWithApi.debug.xcconfig */,
+				357E365AB87AB5393ABC0C36 /* Pods-IppanWithApi.release.xcconfig */,
+				040525C44073AB06E059EB11 /* Pods-Shino.debug.xcconfig */,
+				7D07EC1DE82001F3D26C1FD1 /* Pods-Shino.release.xcconfig */,
+				B197C9FAC804EF6A591AF38D /* Pods-ShinoWithApi.debug.xcconfig */,
+				12DFF712D62975FE5658DEED /* Pods-ShinoWithApi.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		9A42274909CAAD1BE26BCE22 /* SharedApp */ = {
+			isa = PBXGroup;
+			children = (
+				BCC031B12926E04B9B61A395 /* Assets.xcassets */,
+				41D22A3B914948C52AC11712 /* huuhunokakeiboApp.swift */,
+				065B0583EF5527EF2B5DA858 /* CategoryBetuListView.swift */,
+				ECA2190FC74C44C68C04F402 /* CategoryLargeView.swift */,
+				72456B8318706A379C8776DE /* CategoryMiddleView.swift */,
+				B3E6CFFD8D47CDC78EF0636A /* CategorySmallEditView.swift */,
+				BC3EC091C541BBB2311D4060 /* CategorySmallView.swift */,
+				4155B246B3485F7C675651E2 /* ContentView.swift */,
+				B784852BEAE7A8B9738B14B0 /* CustomCategoryBetuListView.swift */,
+				371FDA533295B3E53CC5BFAF /* CustomKyoutuu.swift */,
+				4916FBA72BDCFCCD0A088383 /* CustomSyuushiKyoutuu.swift */,
+				485DAB1D0B361D2548BEBDBC /* CustomTabView.swift */,
+				4E4DFD9CD0A6CAD19C032BCA /* Db.swift */,
+				F6E612031B6157C07D31C24F /* FavoriteView.swift */,
+				D70363E898DACB1DAC88AEAC /* HomeTabView.swift */,
+				4899E9EFD55042CA61AC3E91 /* KakeiboKyoutuu.swift */,
+				2D7FF29CDA423D7D02760670 /* KakeiboSyuushiKyoutuu.swift */,
+				9EA5A93DAC07D9A02950AFE8 /* KakeiboTabView.swift */,
+				8F7F2D05CCB72B8D6F2417AB /* NyuuryokuView.swift */,
+				E7799D12B52C7405BCD98607 /* NyuusyutukinTabView.swift */,
+				C7EDE493E016468DF8A8A32F /* SettingsAggFixedCostView.swift */,
+				1BE59751C15D089DBA0E5405 /* SettingsAggRangeView.swift */,
+				A3C7F0B999C0861E7EE2759F /* SettingsFixedCostEditView.swift */,
+				B3717CFC91F9C19BF65C3B6A /* SettingsFixedCostView.swift */,
+				7C5CFDC7C8ABB1A39506F7BB /* SettingsKyuuryouView.swift */,
+				29868901F6AA144F4AB4F55B /* SettingsView.swift */,
+				4CBFC991DF9A6705AD83AF2A /* ShishituTabView.swift */,
+				37CCC07AD975153CC3A28680 /* SyunyuuTabView.swift */,
+				8059BA22F6CF0F817B0FC9C7 /* SyuushiKyoutuu.swift */,
+				09F8B5692D4F9018006D8E57 /* Kyouyuu.swift */,
+			);
+			path = SharedApp;
+			sourceTree = "<group>";
+		};
+		9C7AD1CC59EE29EE460ACC95 /* Shino */ = {
+			isa = PBXGroup;
+			children = (
+				09FC036F2CDF7A8A001F71AA /* PurchaseService.swift */,
+				09FC036E2CDF7A8A001F71AA /* ViewModel.swift */,
+				D2A480E88A3DD7F0AC9A0104 /* Sample_Shino.swift */,
+			);
+			path = Shino;
+			sourceTree = "<group>";
+		};
+		ABD2BF2D0AE98820CB0ED3AB /* configs */ = {
+			isa = PBXGroup;
+			children = (
+				892035E2C602D100FAD7B2CE /* Debug.xcconfig */,
+				B28D341DE7A00E1AE54FBAAE /* Release.xcconfig */,
+			);
+			path = configs;
+			sourceTree = "<group>";
+		};
+		BBBC5DE7D1D4AE871175F795 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				06FC1CF95BA55997CEB0B349 /* Ippan.app */,
+				11EF94BBD17B842B166207D4 /* IppanWithApi.app */,
+				3DCC930C5BAC30034069E368 /* Shino.app */,
+				A9A3D4885ECD24D934E716F1 /* ShinoWithApi.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DC56A709B3F67A1C9DF37C47 /* SharedApi */ = {
+			isa = PBXGroup;
+			children = (
+				12605870FF9D1469544910A1 /* Assets.xcassets */,
+				8C72F21E9288F3DC9574EF2D /* huuhunokakeiboApp.swift */,
+				F74F7B457BEB2E85616D526C /* CategoryBetuListView.swift */,
+				EDE5C165FBE81A4E1D9816B5 /* CategoryLargeView.swift */,
+				4B46849072BC0E629318C0D7 /* CategoryMiddleView.swift */,
+				A283F78A40D172EF09377281 /* CategorySmallEditView.swift */,
+				6384B565E0E7623DE49DCD8E /* CategorySmallView.swift */,
+				4871272C45B72EBF0EA77ABC /* ContentView.swift */,
+				0901413A2D2A3461009E77F0 /* LoginView.swift */,
+				B05070B58F0712A4AB88196C /* CustomCategoryBetuListView.swift */,
+				B2D4570234A8AAA82BD1F08C /* CustomKyoutuu.swift */,
+				1B9256E7232A009039FE8964 /* CustomSyuushiKyoutuu.swift */,
+				2447E22C46A1CEA10CF5DF73 /* CustomTabView.swift */,
+				EC8C916678D49DF59B694AE7 /* Api.swift */,
+				09998FDE2CFB06A300201E0A /* ApiKyoutuu.swift */,
+				DD6486C3956394B48ADC5441 /* FavoriteView.swift */,
+				E25F0CDDDE1F52BED6C9C8FF /* HomeTabView.swift */,
+				2802756AA9E3905FEC6A1D3A /* KakeiboTabView.swift */,
+				F24F24AE148BE5D2FEF22FD8 /* KakeiboKyoutuu.swift */,
+				46605CE3382D7F700B276FB2 /* KakeiboSyuushiKyoutuu.swift */,
+				2C79BEDFCFFAD5DACEF0D04B /* NyuuryokuView.swift */,
+				50BF8642C173BF17E25C1965 /* NyuusyutukinTabView.swift */,
+				496D90632560979A26D58453 /* SettingsAggFixedCostView.swift */,
+				5FE66BE1449BE8C3FA9CEBAC /* SettingsAggRangeView.swift */,
+				7638FD729EDF75608811F88A /* SettingsFixedCostEditView.swift */,
+				53F56AD085A3B5E5D6A9DD02 /* SettingsFixedCostView.swift */,
+				AD5C2B65585BD0616C153BBF /* SettingsKyuuryouView.swift */,
+				1C5D4BB223929EED3038786E /* SettingsView.swift */,
+				F9835C79AD7C182E563B84DA /* ShishituTabView.swift */,
+				0BD549B895E95DD1E616CDF9 /* SyunyuuTabView.swift */,
+				79F79839EC1FC0336C0DB7BB /* SyuushiKyoutuu.swift */,
+				09F8B56C2D4F904C006D8E57 /* Kyouyuu.swift */,
+				09FC03782CDF7BD4001F71AA /* ViewModel.swift */,
+			);
+			path = SharedApi;
+			sourceTree = "<group>";
+		};
+		E239D9C6C7EA24DD7FB4C39C /* ShinoWithApi */ = {
+			isa = PBXGroup;
+			children = (
+				1EEC35BD29914E480BE8FC81 /* Sample_Shino.swift */,
+				09FC03842CDF7C36001F71AA /* PurchaseService.swift */,
+			);
+			path = ShinoWithApi;
+			sourceTree = "<group>";
+		};
+		E4257AAEB95B1E1F3C32051A /* IppanWithApi */ = {
+			isa = PBXGroup;
+			children = (
+				09FC03792CDF7BD4001F71AA /* PurchaseService.swift */,
+				37E576B30B3EBD07E93085AF /* Sample_Ippan.swift */,
+			);
+			path = IppanWithApi;
+			sourceTree = "<group>";
+		};
+		EFA1CA81BB26A947895F911E /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				09FC041E2CDFA031001F71AA /* Info.plist */,
+				27AD0EDE05492A07394F77F2 /* Assets.xcassets */,
+				312522A64F2F90D86764813C /* Extension.swift */,
+				3E69501776DAC959DE0F2893 /* KeyboardView.swift */,
+				20DD63DC17FBACA43352F57B /* KyoutuuView.swift */,
+				778647059DA1804AE81A7637 /* NumberPlateView.swift */,
+				C4458C6B98FD2AC4E1DD6DC4 /* OperatorButtons.swift */,
+				651D5C793DA11C5C391B3AC9 /* OtherOperatorButtons.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4B2EEEB44E591B46A48D3160 /* Shino */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E88AB1A02891F7140E466A35 /* Build configuration list for PBXNativeTarget "Shino" */;
+			buildPhases = (
+				BFDFA1BE9B3C9CB8E93444CC /* [CP] Check Pods Manifest.lock */,
+				7E7BA47332634FBC86BE9095 /* Sources */,
+				D6D8E0C1E78CCE73FE69023B /* Resources */,
+				E7F3174B51A4CA663743FCA9 /* Frameworks */,
+				F972B452BD474DDAE5E21F5B /* [CP] Embed Pods Frameworks */,
+				8DAC6838939E332B3572E7F2 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Shino;
+			productName = Shino;
+			productReference = 3DCC930C5BAC30034069E368 /* Shino.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4D3257E0E69B4FC2F4F8E42B /* ShinoWithApi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3124D244A27A9A7498320A23 /* Build configuration list for PBXNativeTarget "ShinoWithApi" */;
+			buildPhases = (
+				01D02ED21CE079B30073CD31 /* [CP] Check Pods Manifest.lock */,
+				F2A6A4F02C06C0B83041EED3 /* Sources */,
+				74133FC1EC838E7D9285B113 /* Resources */,
+				64469103A0044B07B396C156 /* Frameworks */,
+				F41C810A4E170C99B0E96786 /* [CP] Embed Pods Frameworks */,
+				CD7D72AA3581BADEB6C768B1 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShinoWithApi;
+			productName = ShinoWithApi;
+			productReference = A9A3D4885ECD24D934E716F1 /* ShinoWithApi.app */;
+			productType = "com.apple.product-type.application";
+		};
+		65224E8E68C2E8AABFB3A99B /* IppanWithApi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5C1AFEB63189BC8D99F2B57E /* Build configuration list for PBXNativeTarget "IppanWithApi" */;
+			buildPhases = (
+				028811FD069DA037E93A8DE9 /* [CP] Check Pods Manifest.lock */,
+				50B03F15596802250CC9031D /* Sources */,
+				C003F34069BBF919357D17D3 /* Resources */,
+				455976AEC60EADF1B78B6869 /* Frameworks */,
+				268DE43F342271C795C45A4F /* [CP] Embed Pods Frameworks */,
+				765A3010EF83A0811EB50509 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IppanWithApi;
+			productName = IppanWithApi;
+			productReference = 11EF94BBD17B842B166207D4 /* IppanWithApi.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7229420872B930963773ECE6 /* Ippan */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 25579503C4FB0BAD418051D5 /* Build configuration list for PBXNativeTarget "Ippan" */;
+			buildPhases = (
+				14790162A1ADAFC83FB87725 /* [CP] Check Pods Manifest.lock */,
+				7249CD02A56785A6629D82E1 /* Sources */,
+				5EF3A063AFF9935F2A12A37B /* Resources */,
+				0F01A519789D3569CA6A9815 /* Frameworks */,
+				214A049BBBB5EA55BFAFE517 /* [CP] Embed Pods Frameworks */,
+				1DBBA56E0837A177D87DF778 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Ippan;
+			productName = Ippan;
+			productReference = 06FC1CF95BA55997CEB0B349 /* Ippan.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D82A21229BCB0BB05B62B415 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					4B2EEEB44E591B46A48D3160 = {
+						DevelopmentTeam = 52ELDXKAD2;
+						ProvisioningStyle = Automatic;
+					};
+					4D3257E0E69B4FC2F4F8E42B = {
+						DevelopmentTeam = 52ELDXKAD2;
+						ProvisioningStyle = Automatic;
+					};
+					65224E8E68C2E8AABFB3A99B = {
+						DevelopmentTeam = 52ELDXKAD2;
+						ProvisioningStyle = Automatic;
+					};
+					7229420872B930963773ECE6 = {
+						DevelopmentTeam = 52ELDXKAD2;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = DA5CE770300CD033B355F2D4 /* Build configuration list for PBXProject "huuhunokakeibo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 3CC18B066B322940753A71BA;
+			productRefGroup = BBBC5DE7D1D4AE871175F795 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4B2EEEB44E591B46A48D3160 /* Shino */,
+				7229420872B930963773ECE6 /* Ippan */,
+				4D3257E0E69B4FC2F4F8E42B /* ShinoWithApi */,
+				65224E8E68C2E8AABFB3A99B /* IppanWithApi */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5EF3A063AFF9935F2A12A37B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6C199CAB7FED12B240DF502 /* Assets.xcassets in Resources */,
+				B28B95822B4BB7A99C0A81C3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		74133FC1EC838E7D9285B113 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				143F9C1806F14F29D697280E /* Assets.xcassets in Resources */,
+				5C9B02BD53E376805510C0E3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C003F34069BBF919357D17D3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E718E688AA87EC88142720A4 /* Assets.xcassets in Resources */,
+				9E1444D16F25000F66FEDC82 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D6D8E0C1E78CCE73FE69023B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7E883B042A490B3565F6C911 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		01D02ED21CE079B30073CD31 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ShinoWithApi-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		028811FD069DA037E93A8DE9 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-IppanWithApi-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		14790162A1ADAFC83FB87725 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Ippan-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		1DBBA56E0837A177D87DF778 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Ippan/Pods-Ippan-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Ippan/Pods-Ippan-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Ippan/Pods-Ippan-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		214A049BBBB5EA55BFAFE517 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Ippan/Pods-Ippan-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Ippan/Pods-Ippan-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Ippan/Pods-Ippan-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		268DE43F342271C795C45A4F /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-IppanWithApi/Pods-IppanWithApi-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-IppanWithApi/Pods-IppanWithApi-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-IppanWithApi/Pods-IppanWithApi-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		765A3010EF83A0811EB50509 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-IppanWithApi/Pods-IppanWithApi-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-IppanWithApi/Pods-IppanWithApi-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-IppanWithApi/Pods-IppanWithApi-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8DAC6838939E332B3572E7F2 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Shino/Pods-Shino-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Shino/Pods-Shino-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Shino/Pods-Shino-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BFDFA1BE9B3C9CB8E93444CC /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Shino-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		CD7D72AA3581BADEB6C768B1 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShinoWithApi/Pods-ShinoWithApi-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShinoWithApi/Pods-ShinoWithApi-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ShinoWithApi/Pods-ShinoWithApi-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F41C810A4E170C99B0E96786 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShinoWithApi/Pods-ShinoWithApi-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShinoWithApi/Pods-ShinoWithApi-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ShinoWithApi/Pods-ShinoWithApi-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F972B452BD474DDAE5E21F5B /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Shino/Pods-Shino-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Shino/Pods-Shino-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Shino/Pods-Shino-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		50B03F15596802250CC9031D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09FC037B2CDF7BD4001F71AA /* PurchaseService.swift in Sources */,
+				09FC038E2CDF9F04001F71AA /* Extension.swift in Sources */,
+				09FC03F92CDF9F38001F71AA /* SettingsFixedCostEditView.swift in Sources */,
+				09FC03FA2CDF9F38001F71AA /* huuhunokakeiboApp.swift in Sources */,
+				09FC03FB2CDF9F38001F71AA /* CategorySmallView.swift in Sources */,
+				09FC03FD2CDF9F38001F71AA /* KakeiboKyoutuu.swift in Sources */,
+				09998FE02CFB06A300201E0A /* ApiKyoutuu.swift in Sources */,
+				09FC03FE2CDF9F38001F71AA /* KakeiboSyuushiKyoutuu.swift in Sources */,
+				09FC03FF2CDF9F38001F71AA /* KakeiboTabView.swift in Sources */,
+				09FC04002CDF9F38001F71AA /* NyuusyutukinTabView.swift in Sources */,
+				09FC04012CDF9F38001F71AA /* ContentView.swift in Sources */,
+				09FC04032CDF9F38001F71AA /* CustomTabView.swift in Sources */,
+				09FC04042CDF9F38001F71AA /* SettingsAggFixedCostView.swift in Sources */,
+				09FC04052CDF9F38001F71AA /* Api.swift in Sources */,
+				09FC04062CDF9F38001F71AA /* SettingsKyuuryouView.swift in Sources */,
+				09FC04072CDF9F38001F71AA /* SettingsView.swift in Sources */,
+				09FC04082CDF9F38001F71AA /* SyunyuuTabView.swift in Sources */,
+				09FC04092CDF9F38001F71AA /* SyuushiKyoutuu.swift in Sources */,
+				09FC040B2CDF9F38001F71AA /* CustomKyoutuu.swift in Sources */,
+				09FC040D2CDF9F38001F71AA /* FavoriteView.swift in Sources */,
+				09FC040E2CDF9F38001F71AA /* CategoryBetuListView.swift in Sources */,
+				09FC040F2CDF9F38001F71AA /* CustomSyuushiKyoutuu.swift in Sources */,
+				09FC04102CDF9F38001F71AA /* ShishituTabView.swift in Sources */,
+				09FC04112CDF9F38001F71AA /* HomeTabView.swift in Sources */,
+				09FC04132CDF9F38001F71AA /* NyuuryokuView.swift in Sources */,
+				09FC04162CDF9F38001F71AA /* SettingsFixedCostView.swift in Sources */,
+				09FC04172CDF9F38001F71AA /* CategoryMiddleView.swift in Sources */,
+				09F8B5702D4F9112006D8E57 /* Kyouyuu.swift in Sources */,
+				09FC04192CDF9F38001F71AA /* SettingsAggRangeView.swift in Sources */,
+				09FC041B2CDF9F38001F71AA /* CategorySmallEditView.swift in Sources */,
+				09FC041C2CDF9F38001F71AA /* CategoryLargeView.swift in Sources */,
+				09FC041D2CDF9F38001F71AA /* CustomCategoryBetuListView.swift in Sources */,
+				5BC6A959F91FA83B2BBF1FEC /* Sample_Ippan.swift in Sources */,
+				09FC037A2CDF7BD4001F71AA /* ViewModel.swift in Sources */,
+				09FC03952CDF9F0B001F71AA /* OperatorButtons.swift in Sources */,
+				09FC03962CDF9F0B001F71AA /* OtherOperatorButtons.swift in Sources */,
+				09FC03982CDF9F0B001F71AA /* KeyboardView.swift in Sources */,
+				09FC03992CDF9F0B001F71AA /* KyoutuuView.swift in Sources */,
+				0901413C2D2A3461009E77F0 /* LoginView.swift in Sources */,
+				09FC039A2CDF9F0B001F71AA /* NumberPlateView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7249CD02A56785A6629D82E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6103C73FBC8F5747B200DDD1 /* CategoryBetuListView.swift in Sources */,
+				28621849AD647F01F34A6F27 /* CategoryLargeView.swift in Sources */,
+				09F8B56B2D4F9018006D8E57 /* Kyouyuu.swift in Sources */,
+				1EEF5ED7D13D5478B712F7BE /* CategoryMiddleView.swift in Sources */,
+				2B2274646767830039A48998 /* CategorySmallEditView.swift in Sources */,
+				09FC03822CDF7C08001F71AA /* PurchaseService.swift in Sources */,
+				BB438206F7208FDDE0AF659F /* CategorySmallView.swift in Sources */,
+				B6F0F9607D2951A342452B3F /* ContentView.swift in Sources */,
+				7E88351DB1B50C4DAEE65912 /* CustomCategoryBetuListView.swift in Sources */,
+				F582AFA74FCAFFF8D8C0C28A /* CustomKyoutuu.swift in Sources */,
+				F254E95B72B6DEBEF3EBC35C /* CustomSyuushiKyoutuu.swift in Sources */,
+				42659E0CA38C004C5D380532 /* CustomTabView.swift in Sources */,
+				E4058E3B4807499DF05491CE /* Db.swift in Sources */,
+				9F2CB5B40EA0635113BEDA59 /* Extension.swift in Sources */,
+				8C4220AC0DCC7EFFE5EA0918 /* FavoriteView.swift in Sources */,
+				120A99FE8D06BAFD8C6F6F4B /* HomeTabView.swift in Sources */,
+				E067B812621E68653F5F55B2 /* KakeiboKyoutuu.swift in Sources */,
+				090C1DE12CE0B95500B2AF6D /* SampleIppan.swift in Sources */,
+				E3E2CA740F8D110E0B1386F8 /* KakeiboSyuushiKyoutuu.swift in Sources */,
+				09FC03832CDF7C08001F71AA /* ViewModel.swift in Sources */,
+				D1D92847B0B239D89CA2E779 /* KakeiboTabView.swift in Sources */,
+				2B20BA0014AD8B96BE8CADF1 /* KeyboardView.swift in Sources */,
+				C5AAF47261802D72628B61E9 /* KyoutuuView.swift in Sources */,
+				152E31F19201BD3322F8181E /* NumberPlateView.swift in Sources */,
+				9174AC1A1CC6058F667BE9EA /* NyuuryokuView.swift in Sources */,
+				F8E7F2B9ACDA16068FF41521 /* NyuusyutukinTabView.swift in Sources */,
+				EFD375C3869345DE22A2EF36 /* OperatorButtons.swift in Sources */,
+				F2A65839C1675711771555BC /* OtherOperatorButtons.swift in Sources */,
+				A3687A25502C1D5724E9F94C /* SettingsAggFixedCostView.swift in Sources */,
+				6BB90C8AB2264DB676C20E05 /* SettingsAggRangeView.swift in Sources */,
+				69A845C122EB4DE5B664B58B /* SettingsFixedCostEditView.swift in Sources */,
+				975768D3C2C3D326BE636513 /* SettingsFixedCostView.swift in Sources */,
+				AD78FB3893A61BF5F28CEFF2 /* SettingsKyuuryouView.swift in Sources */,
+				6FD1EE1678E31639E20A1E92 /* SettingsView.swift in Sources */,
+				D9DADC456BEB20CB8385272A /* ShishituTabView.swift in Sources */,
+				9A5215FDF9F5FDEEC2446562 /* SyunyuuTabView.swift in Sources */,
+				EE437408EA5FBE29DB6C046B /* SyuushiKyoutuu.swift in Sources */,
+				DB474F172B7F05178DBECEA3 /* huuhunokakeiboApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E7BA47332634FBC86BE9095 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C0A3EE5FA2C336EA680C450 /* CategoryBetuListView.swift in Sources */,
+				F1674698E2ECF7C13F81BD96 /* CategoryLargeView.swift in Sources */,
+				09F8B56A2D4F9018006D8E57 /* Kyouyuu.swift in Sources */,
+				324C22A67F95F6B9C7F63C97 /* CategoryMiddleView.swift in Sources */,
+				6E40C4AD88C8246047B76233 /* CategorySmallEditView.swift in Sources */,
+				09FC03742CDF7A8A001F71AA /* PurchaseService.swift in Sources */,
+				0E51A53B1082B2D7C0C54E1A /* CategorySmallView.swift in Sources */,
+				1D7F9353295C6F82785F4C54 /* ContentView.swift in Sources */,
+				9044F0B331A7DB239A460151 /* CustomCategoryBetuListView.swift in Sources */,
+				9702AA7503AB1E6B7B8C814B /* CustomKyoutuu.swift in Sources */,
+				24FB76D264DBB27C76DA2A67 /* CustomSyuushiKyoutuu.swift in Sources */,
+				B971EB8B51762FA6F798EC30 /* CustomTabView.swift in Sources */,
+				F13C0261EDEB1A7F63CD9DC2 /* Db.swift in Sources */,
+				48BA87840ACE828F12196480 /* Extension.swift in Sources */,
+				B22BEDF9D08C039F6E7DEDED /* FavoriteView.swift in Sources */,
+				C7122A598793069B0FB724CB /* HomeTabView.swift in Sources */,
+				6287CCB907924D836348CF35 /* KakeiboKyoutuu.swift in Sources */,
+				773516CEFD92EAF5B10A94D6 /* KakeiboSyuushiKyoutuu.swift in Sources */,
+				460704C220946F771EA81D34 /* KakeiboTabView.swift in Sources */,
+				5B6EA8CFC99C67D1781D0B3E /* KeyboardView.swift in Sources */,
+				F7DC98F1EBA0C1A3FFFA0062 /* KyoutuuView.swift in Sources */,
+				A9A40256C198F6D121A5009F /* NumberPlateView.swift in Sources */,
+				09FC03702CDF7A8A001F71AA /* ViewModel.swift in Sources */,
+				6855A3A10412BDC7E8BB4AA4 /* NyuuryokuView.swift in Sources */,
+				BDB1B80C7184249EBD847ECA /* NyuusyutukinTabView.swift in Sources */,
+				4DD8CC1C20758C2EBD369981 /* OperatorButtons.swift in Sources */,
+				042384E23B82C2A6292264F5 /* OtherOperatorButtons.swift in Sources */,
+				3F6B1ABB0E71A8D9EBFF99D2 /* Sample_Shino.swift in Sources */,
+				6017E534B476EAA6325D2F28 /* SettingsAggFixedCostView.swift in Sources */,
+				17E7773B69DC2E84E3EB5879 /* SettingsAggRangeView.swift in Sources */,
+				F93179823182ACEC16A61B35 /* SettingsFixedCostEditView.swift in Sources */,
+				78455DBB088BC7257955CE2F /* SettingsFixedCostView.swift in Sources */,
+				D4CEBE11B124C83E42BB91D3 /* SettingsKyuuryouView.swift in Sources */,
+				51BFFE194271F7E523A5D2D2 /* SettingsView.swift in Sources */,
+				DB9A4019E6CC60C9DFF7E704 /* ShishituTabView.swift in Sources */,
+				F2003AE7944F11227AEC948A /* SyunyuuTabView.swift in Sources */,
+				8371179E2C132ADA746226EE /* SyuushiKyoutuu.swift in Sources */,
+				6AA21A05579AC705247C1E61 /* huuhunokakeiboApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2A6A4F02C06C0B83041EED3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09FC038D2CDF9F03001F71AA /* Extension.swift in Sources */,
+				09FC03D42CDF9F37001F71AA /* SettingsFixedCostEditView.swift in Sources */,
+				09FC03D52CDF9F37001F71AA /* huuhunokakeiboApp.swift in Sources */,
+				09FC03D62CDF9F37001F71AA /* CategorySmallView.swift in Sources */,
+				09FC03D82CDF9F37001F71AA /* KakeiboKyoutuu.swift in Sources */,
+				09998FDF2CFB06A300201E0A /* ApiKyoutuu.swift in Sources */,
+				09FC03D92CDF9F37001F71AA /* KakeiboSyuushiKyoutuu.swift in Sources */,
+				09FC03DA2CDF9F37001F71AA /* KakeiboTabView.swift in Sources */,
+				09FC03DB2CDF9F37001F71AA /* NyuusyutukinTabView.swift in Sources */,
+				09FC03DC2CDF9F37001F71AA /* ContentView.swift in Sources */,
+				09FC03DE2CDF9F37001F71AA /* CustomTabView.swift in Sources */,
+				09FC03DF2CDF9F37001F71AA /* SettingsAggFixedCostView.swift in Sources */,
+				09FC03E02CDF9F37001F71AA /* Api.swift in Sources */,
+				09FC03E12CDF9F37001F71AA /* SettingsKyuuryouView.swift in Sources */,
+				09FC03E22CDF9F37001F71AA /* SettingsView.swift in Sources */,
+				09FC03E32CDF9F37001F71AA /* SyunyuuTabView.swift in Sources */,
+				09FC03E42CDF9F37001F71AA /* SyuushiKyoutuu.swift in Sources */,
+				09FC03E62CDF9F37001F71AA /* CustomKyoutuu.swift in Sources */,
+				09FC03E82CDF9F37001F71AA /* FavoriteView.swift in Sources */,
+				09FC03E92CDF9F37001F71AA /* CategoryBetuListView.swift in Sources */,
+				09FC03EA2CDF9F37001F71AA /* CustomSyuushiKyoutuu.swift in Sources */,
+				09FC03EB2CDF9F37001F71AA /* ShishituTabView.swift in Sources */,
+				09FC03EC2CDF9F37001F71AA /* HomeTabView.swift in Sources */,
+				09FC03EE2CDF9F37001F71AA /* NyuuryokuView.swift in Sources */,
+				09FC03F12CDF9F37001F71AA /* SettingsFixedCostView.swift in Sources */,
+				09FC03F22CDF9F37001F71AA /* CategoryMiddleView.swift in Sources */,
+				09F8B56F2D4F9112006D8E57 /* Kyouyuu.swift in Sources */,
+				09FC03F42CDF9F37001F71AA /* SettingsAggRangeView.swift in Sources */,
+				09FC03F62CDF9F37001F71AA /* CategorySmallEditView.swift in Sources */,
+				09FC03F72CDF9F37001F71AA /* CategoryLargeView.swift in Sources */,
+				090510602E04DFCF005AB7DF /* ViewModel.swift in Sources */,
+				09FC03F82CDF9F37001F71AA /* CustomCategoryBetuListView.swift in Sources */,
+				CF8F08D31D772A308C8C3AFC /* Sample_Shino.swift in Sources */,
+				09FC03862CDF7C36001F71AA /* PurchaseService.swift in Sources */,
+				09FC038F2CDF9F0A001F71AA /* OperatorButtons.swift in Sources */,
+				09FC03902CDF9F0A001F71AA /* OtherOperatorButtons.swift in Sources */,
+				09FC03922CDF9F0A001F71AA /* KeyboardView.swift in Sources */,
+				09FC03932CDF9F0A001F71AA /* KyoutuuView.swift in Sources */,
+				0901413B2D2A3461009E77F0 /* LoginView.swift in Sources */,
+				09FC03942CDF9F0A001F71AA /* NumberPlateView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		004BB2B39ADFC0A164370E4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 892035E2C602D100FAD7B2CE /* Debug.xcconfig */;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 52ELDXKAD2;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = Shared/Info.plist;
+			};
+			name = Debug;
+		};
+		6E8CEAD09E51C364BB1EAC2C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 357E365AB87AB5393ABC0C36 /* Pods-IppanWithApi.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				INFOPLIST_FILE = Shared/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kt.huuhunokakeiboIppanWithApi;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7321018040F9EC5581E40C37 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B28D341DE7A00E1AE54FBAAE /* Release.xcconfig */;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 52ELDXKAD2;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = Shared/Info.plist;
+			};
+			name = Release;
+		};
+		9FC1C2314BEFFDA69F9C9919 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 871D08FE5500F6D7656BFD5A /* Pods-Ippan.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "";
+				INFOPLIST_FILE = Shared/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "夫婦の家計簿(local)";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kt.huuhunokakeiboIppan;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A571B87AE80114BFA1BFF8E7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ABAD0D5C6E11E3D62B6C5F31 /* Pods-Ippan.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_ASSET_PATHS = "";
+				INFOPLIST_FILE = Shared/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "夫婦の家計簿(local)";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kt.huuhunokakeiboIppan;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BD63B25FED5506970DF3691D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 12DFF712D62975FE5658DEED /* Pods-ShinoWithApi.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				INFOPLIST_FILE = Shared/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "夫婦の家計簿(APIver)";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kt.huuhunokakeiboWithApi;
+				SDKROOT = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C6D0D3228A01AE2C94F17C3E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B197C9FAC804EF6A591AF38D /* Pods-ShinoWithApi.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				INFOPLIST_FILE = Shared/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "夫婦の家計簿(APIver)";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kt.huuhunokakeiboWithApi;
+				SDKROOT = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D889BC31B83F519243656983 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 040525C44073AB06E059EB11 /* Pods-Shino.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 91;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = Shared/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "夫婦の家計簿";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kt.huuhunokakeibo;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E15F8CC5208DE97B49716A70 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E84530C0EBE5FAB114E0EEEC /* Pods-IppanWithApi.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				INFOPLIST_FILE = Shared/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kt.huuhunokakeiboIppanWithApi;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E58D6B78B680FDC071E4AE17 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7D07EC1DE82001F3D26C1FD1 /* Pods-Shino.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 91;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = Shared/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "夫婦の家計簿";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kt.huuhunokakeibo;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		25579503C4FB0BAD418051D5 /* Build configuration list for PBXNativeTarget "Ippan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A571B87AE80114BFA1BFF8E7 /* Debug */,
+				9FC1C2314BEFFDA69F9C9919 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3124D244A27A9A7498320A23 /* Build configuration list for PBXNativeTarget "ShinoWithApi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C6D0D3228A01AE2C94F17C3E /* Debug */,
+				BD63B25FED5506970DF3691D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5C1AFEB63189BC8D99F2B57E /* Build configuration list for PBXNativeTarget "IppanWithApi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E15F8CC5208DE97B49716A70 /* Debug */,
+				6E8CEAD09E51C364BB1EAC2C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DA5CE770300CD033B355F2D4 /* Build configuration list for PBXProject "huuhunokakeibo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				004BB2B39ADFC0A164370E4E /* Debug */,
+				7321018040F9EC5581E40C37 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E88AB1A02891F7140E466A35 /* Build configuration list for PBXNativeTarget "Shino" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D889BC31B83F519243656983 /* Debug */,
+				E58D6B78B680FDC071E4AE17 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D82A21229BCB0BB05B62B415 /* Project object */;
+}

@@ -1,0 +1,6 @@
+framework module Pods_Shino {
+  umbrella header "Pods-Shino-umbrella.h"
+
+  export *
+  module * { export * }
+}
