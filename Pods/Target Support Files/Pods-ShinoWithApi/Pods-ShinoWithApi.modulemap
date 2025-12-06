@@ -1,6 +1,0 @@
-framework module Pods_ShinoWithApi {
-  umbrella header "Pods-ShinoWithApi-umbrella.h"
-
-  export *
-  module * { export * }
-}

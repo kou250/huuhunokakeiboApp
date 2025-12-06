@@ -1,0 +1,24 @@
+# Xcode
+#
+## User settings
+xcuserdata/
+
+## Build products
+build/
+DerivedData/
+
+## Generated files
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.swp
+*~.nib
+*.xcuserstate
+.DS_Store
+
+## Dependency Managers
+Pods/
+Carthage/Build/
+# Swift Package Manager
+.swiftpm/
